@@ -45,3 +45,6 @@ Muitas APIs exigem uma chave (API key) ou um token enviado no cabeçalho da requ
 ```
 Authorization: Bearer SEU_TOKEN
 ```
+
+## Boas práticas ao consumir APIs
+Antes de integrar uma API ao seu projeto, leia a documentação para entender os endpoints disponíveis, os formatos de entrada e saída e os limites de uso (*rate limit*). Nunca deixe chaves e tokens expostos no código: guarde-os em variáveis de ambiente. Também trate os erros da resposta, verificando o código de status antes de usar os dados, e use versionamento (como `/v1/`) para que mudanças futuras na API não quebrem a sua aplicação.
